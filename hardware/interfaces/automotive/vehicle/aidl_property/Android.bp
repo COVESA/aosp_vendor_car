@@ -1,0 +1,43 @@
+/*
+ * Copyright (C) 2026 BMW Group
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+aidl_interface {
+    name: "vendor.android.hardware.automotive.vehicle.property",
+    vendor_available: true,
+    imports: ["android.hardware.automotive.vehicle.property-V4"],
+    srcs: [
+        // Include custom AIDLs
+        "vendor/android/hardware/automotive/vehicle/*.aidl",
+    ],
+    frozen: false, // false because the interface is in development
+    stability: "vintf",
+    backend: {
+        cpp: {
+            enabled: false,
+        },
+        java: {
+            sdk_version: "module_current",
+            min_sdk_version: "31",
+            apex_available: [
+                "//apex_available:platform",
+                "com.android.car.framework",
+            ],
+        },
+        rust: {
+            enabled: true,
+        },
+    },
+    host_supported: true,
+}
