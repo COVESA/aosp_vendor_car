@@ -68,7 +68,7 @@ enum VehiclePropertyOem {
 	 * driver is performing the DDT. Level 3 ADS disengages either an appropriate time after issuing a request to intervene or
 	 * immediately upon user request. Level 2 DAS (Driving automation system) disengages immediately upon driver request.
 	 * However, since many Level 2 DAS, often termed "Level 2.5", warn the driver shortly before reaching their operational
-	 * limits, the OEM also supports the DISENGAGING state for SAE_2. Nevertheless, it should be noted that the SAE J3016
+	 * limits, the VSS also supports the DISENGAGING state for SAE_2. Nevertheless, it should be noted that the SAE J3016
 	 * states that it is incorrect to describe driving automation features using fractional levels.
 	 *
 	 * @change_mode VehiclePropertyChangeMode.ON_CHANGE
@@ -3675,7 +3675,7 @@ enum VehiclePropertyOem {
 	CABIN_SEAT_ROW1_DRIVER_SIDE_SEAT_BELT_HEIGHT = 0x076c + VehiclePropertyGroup.OEM + VehicleArea.GLOBAL + VehiclePropertyType.INT32,
 
 	/**
-	 * In OEM it is assumed that tilting a seat affects both seating (seat bottom) and backrest, i.e. the angle between seating
+	 * In VSS it is assumed that tilting a seat affects both seating (seat bottom) and backrest, i.e. the angle between seating
 	 * and backrest will not be affected when changing Tilt.
 	 *
 	 * @change_mode VehiclePropertyChangeMode.ON_CHANGE
@@ -4199,7 +4199,7 @@ enum VehiclePropertyOem {
 	CABIN_SEAT_ROW1_MIDDLE_SEAT_BELT_HEIGHT = 0x07a5 + VehiclePropertyGroup.OEM + VehicleArea.GLOBAL + VehiclePropertyType.INT32,
 
 	/**
-	 * In OEM it is assumed that tilting a seat affects both seating (seat bottom) and backrest, i.e. the angle between seating
+	 * In VSS it is assumed that tilting a seat affects both seating (seat bottom) and backrest, i.e. the angle between seating
 	 * and backrest will not be affected when changing Tilt.
 	 *
 	 * @change_mode VehiclePropertyChangeMode.ON_CHANGE
@@ -4723,7 +4723,7 @@ enum VehiclePropertyOem {
 	CABIN_SEAT_ROW1_PASSENGER_SIDE_SEAT_BELT_HEIGHT = 0x07de + VehiclePropertyGroup.OEM + VehicleArea.GLOBAL + VehiclePropertyType.INT32,
 
 	/**
-	 * In OEM it is assumed that tilting a seat affects both seating (seat bottom) and backrest, i.e. the angle between seating
+	 * In VSS it is assumed that tilting a seat affects both seating (seat bottom) and backrest, i.e. the angle between seating
 	 * and backrest will not be affected when changing Tilt.
 	 *
 	 * @change_mode VehiclePropertyChangeMode.ON_CHANGE
@@ -5247,7 +5247,7 @@ enum VehiclePropertyOem {
 	CABIN_SEAT_ROW2_DRIVER_SIDE_SEAT_BELT_HEIGHT = 0x0817 + VehiclePropertyGroup.OEM + VehicleArea.GLOBAL + VehiclePropertyType.INT32,
 
 	/**
-	 * In OEM it is assumed that tilting a seat affects both seating (seat bottom) and backrest, i.e. the angle between seating
+	 * In VSS it is assumed that tilting a seat affects both seating (seat bottom) and backrest, i.e. the angle between seating
 	 * and backrest will not be affected when changing Tilt.
 	 *
 	 * @change_mode VehiclePropertyChangeMode.ON_CHANGE
@@ -5771,7 +5771,7 @@ enum VehiclePropertyOem {
 	CABIN_SEAT_ROW2_MIDDLE_SEAT_BELT_HEIGHT = 0x0850 + VehiclePropertyGroup.OEM + VehicleArea.GLOBAL + VehiclePropertyType.INT32,
 
 	/**
-	 * In OEM it is assumed that tilting a seat affects both seating (seat bottom) and backrest, i.e. the angle between seating
+	 * In VSS it is assumed that tilting a seat affects both seating (seat bottom) and backrest, i.e. the angle between seating
 	 * and backrest will not be affected when changing Tilt.
 	 *
 	 * @change_mode VehiclePropertyChangeMode.ON_CHANGE
@@ -6295,7 +6295,7 @@ enum VehiclePropertyOem {
 	CABIN_SEAT_ROW2_PASSENGER_SIDE_SEAT_BELT_HEIGHT = 0x0889 + VehiclePropertyGroup.OEM + VehicleArea.GLOBAL + VehiclePropertyType.INT32,
 
 	/**
-	 * In OEM it is assumed that tilting a seat affects both seating (seat bottom) and backrest, i.e. the angle between seating
+	 * In VSS it is assumed that tilting a seat affects both seating (seat bottom) and backrest, i.e. the angle between seating
 	 * and backrest will not be affected when changing Tilt.
 	 *
 	 * @change_mode VehiclePropertyChangeMode.ON_CHANGE
@@ -6323,7 +6323,7 @@ enum VehiclePropertyOem {
 	CABIN_SUNROOF_POSITION = 0x070c + VehiclePropertyGroup.OEM + VehicleArea.GLOBAL + VehiclePropertyType.INT32,
 
 	/**
-	 * normal read, privileged write permission, OEM property added to AOSP as new standard property. Is item open or closed?
+	 * normal read, privileged write permission, VSS property added to AOSP as new standard property. Is item open or closed?
 	 * True = Fully or partially open. False = Fully closed.
 	 *
 	 * @change_mode VehiclePropertyChangeMode.ON_CHANGE

@@ -23906,13 +23906,13 @@ public final class VehiclePropertyIdsOem {
 	 *
 	 * <p>Required Permissions:
 	 * <ul>
-	 *  <li>Dangerous permission {@link OemPermissions#PERMISSION_OEM_VERSION_OEM_LABEL_READ} to read property.
+	 *  <li>Dangerous permission {@link OemPermissions#PERMISSION_OEM_VERSION_VSS_LABEL_READ} to read property.
 	 *  <li>Property is not writable
 	 * </ul>
 	 */
 	@FlaggedApi(FLAG_OEM_VEHICLE_PROPERTY)
-	@RequiresPermission.Read(@RequiresPermission(OemPermissions.PERMISSION_OEM_VERSION_OEM_LABEL_READ))
-	public static final int VERSION_OEM_LABEL = 1091570077;
+	@RequiresPermission.Read(@RequiresPermission(OemPermissions.PERMISSION_OEM_VERSION_VSS_LABEL_READ))
+	public static final int VERSION_VSS_LABEL = 1091570077;
 
 	/**
 	 * Supported Version of VSS - Major version.
@@ -23926,13 +23926,13 @@ public final class VehiclePropertyIdsOem {
 	 *
 	 * <p>Required Permissions:
 	 * <ul>
-	 *  <li>Dangerous permission {@link OemPermissions#PERMISSION_OEM_VERSION_OEM_MAJOR_READ} to read property.
+	 *  <li>Dangerous permission {@link OemPermissions#PERMISSION_OEM_VERSION_VSS_MAJOR_READ} to read property.
 	 *  <li>Property is not writable
 	 * </ul>
 	 */
 	@FlaggedApi(FLAG_OEM_VEHICLE_PROPERTY)
-	@RequiresPermission.Read(@RequiresPermission(OemPermissions.PERMISSION_OEM_VERSION_OEM_MAJOR_READ))
-	public static final int VERSION_OEM_MAJOR = 1094715802;
+	@RequiresPermission.Read(@RequiresPermission(OemPermissions.PERMISSION_OEM_VERSION_VSS_MAJOR_READ))
+	public static final int VERSION_VSS_MAJOR = 1094715802;
 
 	/**
 	 * Supported Version of VSS - Minor version.
@@ -23946,13 +23946,13 @@ public final class VehiclePropertyIdsOem {
 	 *
 	 * <p>Required Permissions:
 	 * <ul>
-	 *  <li>Dangerous permission {@link OemPermissions#PERMISSION_OEM_VERSION_OEM_MINOR_READ} to read property.
+	 *  <li>Dangerous permission {@link OemPermissions#PERMISSION_OEM_VERSION_VSS_MINOR_READ} to read property.
 	 *  <li>Property is not writable
 	 * </ul>
 	 */
 	@FlaggedApi(FLAG_OEM_VEHICLE_PROPERTY)
-	@RequiresPermission.Read(@RequiresPermission(OemPermissions.PERMISSION_OEM_VERSION_OEM_MINOR_READ))
-	public static final int VERSION_OEM_MINOR = 1094715803;
+	@RequiresPermission.Read(@RequiresPermission(OemPermissions.PERMISSION_OEM_VERSION_VSS_MINOR_READ))
+	public static final int VERSION_VSS_MINOR = 1094715803;
 
 	/**
 	 * Supported Version of VSS - Patch version.
@@ -23966,13 +23966,13 @@ public final class VehiclePropertyIdsOem {
 	 *
 	 * <p>Required Permissions:
 	 * <ul>
-	 *  <li>Dangerous permission {@link OemPermissions#PERMISSION_OEM_VERSION_OEM_PATCH_READ} to read property.
+	 *  <li>Dangerous permission {@link OemPermissions#PERMISSION_OEM_VERSION_VSS_PATCH_READ} to read property.
 	 *  <li>Property is not writable
 	 * </ul>
 	 */
 	@FlaggedApi(FLAG_OEM_VEHICLE_PROPERTY)
-	@RequiresPermission.Read(@RequiresPermission(OemPermissions.PERMISSION_OEM_VERSION_OEM_PATCH_READ))
-	public static final int VERSION_OEM_PATCH = 1094715804;
+	@RequiresPermission.Read(@RequiresPermission(OemPermissions.PERMISSION_OEM_VERSION_VSS_PATCH_READ))
+	public static final int VERSION_VSS_PATCH = 1094715804;
 
 	/**
 	 * Overall vehicle width excluding mirrors, as defined by SAE J1100-2009 W103.

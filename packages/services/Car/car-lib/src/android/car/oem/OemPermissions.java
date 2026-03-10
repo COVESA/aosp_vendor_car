@@ -5440,16 +5440,16 @@ public final class OemPermissions {
 	public static final String PERMISSION_OEM_VEHICLE_IDENTIFICATION_YEAR_READ = "android.car.permission.oem.VEHICLE_IDENTIFICATION_YEAR_READ";
 
 	@FlaggedApi(FLAG_OEM_VEHICLE_PROPERTY)
-	public static final String PERMISSION_OEM_VERSION_OEM_LABEL_READ = "android.car.permission.oem.VERSION_OEM_LABEL_READ";
+	public static final String PERMISSION_OEM_VERSION_VSS_LABEL_READ = "android.car.permission.oem.VERSION_VSS_LABEL_READ";
 
 	@FlaggedApi(FLAG_OEM_VEHICLE_PROPERTY)
-	public static final String PERMISSION_OEM_VERSION_OEM_MAJOR_READ = "android.car.permission.oem.VERSION_OEM_MAJOR_READ";
+	public static final String PERMISSION_OEM_VERSION_VSS_MAJOR_READ = "android.car.permission.oem.VERSION_VSS_MAJOR_READ";
 
 	@FlaggedApi(FLAG_OEM_VEHICLE_PROPERTY)
-	public static final String PERMISSION_OEM_VERSION_OEM_MINOR_READ = "android.car.permission.oem.VERSION_OEM_MINOR_READ";
+	public static final String PERMISSION_OEM_VERSION_VSS_MINOR_READ = "android.car.permission.oem.VERSION_VSS_MINOR_READ";
 
 	@FlaggedApi(FLAG_OEM_VEHICLE_PROPERTY)
-	public static final String PERMISSION_OEM_VERSION_OEM_PATCH_READ = "android.car.permission.oem.VERSION_OEM_PATCH_READ";
+	public static final String PERMISSION_OEM_VERSION_VSS_PATCH_READ = "android.car.permission.oem.VERSION_VSS_PATCH_READ";
 
 	@FlaggedApi(FLAG_OEM_VEHICLE_PROPERTY)
 	public static final String PERMISSION_OEM_WIDTH_EXCLUDING_MIRRORS_READ = "android.car.permission.oem.WIDTH_EXCLUDING_MIRRORS_READ";
