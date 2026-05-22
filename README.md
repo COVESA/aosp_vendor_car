@@ -38,10 +38,7 @@ For further information see: https://github.com/COVESA/vss-tools?tab=readme-ov-f
 To (re-)generate VSS based AOSP sources run:
 
 ```bash
-vspec export vhal --no-extend-new \
-  --vspec path/to/vehicle_signal_specification/spec/VehicleSignalSpecification.vspec \
-  --vhal-map $ANDROID_BUILD_TOP/device/generic/car/emulator/vhalmap/value_map.json \ 
-  --aosp-workspace-path $ANDROID_BUILD_TOP
+vspec export vhal --no-extend-new --vspec path/to/vehicle_signal_specification/spec/VehicleSignalSpecification.vspec
 ```
 
 This will (re-)generate the following files:
@@ -55,19 +52,37 @@ This will (re-)generate the following files:
 <aosp_workspace>/vendor/car/hardware/interfaces/automotive/vehicle/aidl_property/vendor/android/hardware/automotive/vehicle/VehiclePropertyOem.aidl
 ```
 
+### Approve changes 
+
+```bash
+m vendor.android.hardware.automotive.vehicle.property-update-api
+m android.car-module.stubs.source-update-current-api
+m android.car-stubs-docs-update-current-api
+```
+
+This will (re-)generate:
+
+```bash
+<aosp_workspace>/hardware/interfaces/automotive/vehicle/aidl_property/aidl_api/vendor.android.hardware.automotive.vehicle.property/current/vendor/android/hardware/automotive/vehicle/VehiclePropertyOem.aidl
+<aosp_workspace>/packages/services/Car/car-lib/api/current.txt
+<aosp_workspace>/packages/services/Car/car-lib-module/api/current.txt
+```
+
 ### Generating annotation enums (post processing)
 
 Running `hardware/interfaces/automotive/vehicle/tools/generate_annotation_enums.py`
 
 ```bash
 python $ANDROID_BUILD_TOP/hardware/interfaces/automotive/vehicle/tools/generate_annotation_enums.py
-cd $ANDROID_BUILD_TOP/hardware/interfaces/automotive/vehicle/
 # Revert changes made by generate_annotation_enums.py to the Java files.
 # These two files are used only by fakevhal, which is not used here.
 # They contain a map with more than 1,400 entries, which exceeds the JVM bytecode size limit.
 # This causes the runtime error "Cannot load updatable package code" when CarService starts.
-git restore aidl/generated_lib/4/java/AccessForVehicleProperty.java
-git restore aidl/generated_lib/4/java/ChangeModeForVehicleProperty.java
+git --git-dir="$ANDROID_BUILD_TOP/hardware/interfaces/.git" \
+    --work-tree="$ANDROID_BUILD_TOP/hardware/interfaces" \
+    restore \
+    "$ANDROID_BUILD_TOP/hardware/interfaces/automotive/vehicle/aidl/generated_lib/4/java/AccessForVehicleProperty.java" \
+    "$ANDROID_BUILD_TOP/hardware/interfaces/automotive/vehicle/aidl/generated_lib/4/java/ChangeModeForVehicleProperty.java"
 ```
 
 This will update the following files:
