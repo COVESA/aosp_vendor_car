@@ -1,0 +1,6 @@
+/hardware/interfaces/automotive/vehicle/aidl_property/aidl_api/vendor.android.hardware.automotive.vehicle.property/current/vendor/android/hardware/automotive/vehicle/VehiclePropertyOem.aidl
+/hardware/interfaces/automotive/vehicle/aidl_property/vendor/android/hardware/automotive/vehicle/VehiclePropertyOem.aidl
+/packages/services/Car/car-lib/src/android/car/oem/OemPermissions.java
+/packages/services/Car/car-lib/src/android/car/oem/VehiclePropertyIdsOem.java
+/packages/services/Oem/oem-service/AndroidManifest.xml
+/packages/services/Oem/oem-service/res/values/strings.xml
